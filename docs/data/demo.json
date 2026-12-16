@@ -1,10 +1,10 @@
 {
-  "last_updated": "2026-12-16T01:59:48.109641Z",
+  "last_updated": "2026-12-16T16:49:26.041104Z",
   "_demo": true,
   "runs": [
     {
       "run_id": "demo0094",
-      "timestamp": "2026-11-03T17:34:00.108039Z",
+      "timestamp": "2026-11-03T17:34:00.039631Z",
       "git_sha": "04e652a",
       "branch": "feat/demo-94",
       "pr_number": 194,
@@ -26,7 +26,7 @@
     },
     {
       "run_id": "demo0097",
-      "timestamp": "2026-11-03T18:03:00.108039Z",
+      "timestamp": "2026-11-03T18:03:00.039631Z",
       "git_sha": "9abc027",
       "branch": "feat/demo-97",
       "pr_number": 197,
@@ -48,7 +48,7 @@
     },
     {
       "run_id": "demo0101",
-      "timestamp": "2026-11-04T09:13:00.108039Z",
+      "timestamp": "2026-11-04T09:13:00.039631Z",
       "git_sha": "3827d74",
       "branch": "feat/demo-101",
       "pr_number": 201,
@@ -70,7 +70,7 @@
     },
     {
       "run_id": "demo0099",
-      "timestamp": "2026-11-04T09:52:00.108039Z",
+      "timestamp": "2026-11-04T09:52:00.039631Z",
       "git_sha": "8b7d6e2",
       "branch": "feat/demo-99",
       "pr_number": 199,
@@ -92,7 +92,7 @@
     },
     {
       "run_id": "demo0098",
-      "timestamp": "2026-11-04T11:31:00.108039Z",
+      "timestamp": "2026-11-04T11:31:00.039631Z",
       "git_sha": "63650c4",
       "branch": "feat/demo-98",
       "pr_number": 198,
@@ -114,7 +114,7 @@
     },
     {
       "run_id": "demo0100",
-      "timestamp": "2026-11-04T13:26:00.108039Z",
+      "timestamp": "2026-11-04T13:26:00.039631Z",
       "git_sha": "c476f74",
       "branch": "feat/demo-100",
       "pr_number": 200,
@@ -136,7 +136,7 @@
     },
     {
       "run_id": "demo0102",
-      "timestamp": "2026-11-05T18:47:00.108039Z",
+      "timestamp": "2026-11-05T18:47:00.039631Z",
       "git_sha": "09babac",
       "branch": "feat/demo-102",
       "pr_number": 202,
@@ -158,7 +158,7 @@
     },
     {
       "run_id": "demo0103",
-      "timestamp": "2026-11-06T11:32:00.108039Z",
+      "timestamp": "2026-11-06T11:32:00.039631Z",
       "git_sha": "f4c228e",
       "branch": "feat/demo-103",
       "pr_number": 203,
@@ -186,7 +186,7 @@
     },
     {
       "run_id": "demo0104",
-      "timestamp": "2026-11-06T17:29:23.251762Z",
+      "timestamp": "2026-11-06T17:29:23.183354Z",
       "git_sha": "45467f5",
       "branch": "main",
       "pr_number": null,
@@ -208,7 +208,7 @@
     },
     {
       "run_id": "demo0106",
-      "timestamp": "2026-11-09T11:10:00.108039Z",
+      "timestamp": "2026-11-09T11:10:00.039631Z",
       "git_sha": "6612a93",
       "branch": "feat/demo-106",
       "pr_number": 206,
@@ -236,7 +236,7 @@
     },
     {
       "run_id": "demo0105",
-      "timestamp": "2026-11-09T12:40:00.108039Z",
+      "timestamp": "2026-11-09T12:40:00.039631Z",
       "git_sha": "fa1db5d",
       "branch": "feat/demo-105",
       "pr_number": 205,
@@ -258,7 +258,7 @@
     },
     {
       "run_id": "demo0109",
-      "timestamp": "2026-11-09T13:30:00.108039Z",
+      "timestamp": "2026-11-09T13:30:00.039631Z",
       "git_sha": "35b7b6e",
       "branch": "feat/demo-109",
       "pr_number": 209,
@@ -280,7 +280,7 @@
     },
     {
       "run_id": "demo0107",
-      "timestamp": "2026-11-09T14:40:23.817159Z",
+      "timestamp": "2026-11-09T14:40:23.748751Z",
       "git_sha": "02b042c",
       "branch": "main",
       "pr_number": null,
@@ -302,7 +302,7 @@
     },
     {
       "run_id": "demo0108",
-      "timestamp": "2026-11-09T17:33:00.108039Z",
+      "timestamp": "2026-11-09T17:33:00.039631Z",
       "git_sha": "adc8be6",
       "branch": "feat/demo-108",
       "pr_number": 208,
@@ -324,7 +324,7 @@
     },
     {
       "run_id": "demo0112",
-      "timestamp": "2026-11-10T12:53:00.108039Z",
+      "timestamp": "2026-11-10T12:53:00.039631Z",
       "git_sha": "6f22827",
       "branch": "feat/demo-112",
       "pr_number": 212,
@@ -346,7 +346,7 @@
     },
     {
       "run_id": "demo0110",
-      "timestamp": "2026-11-10T13:54:00.108039Z",
+      "timestamp": "2026-11-10T13:54:00.039631Z",
       "git_sha": "5abe612",
       "branch": "feat/demo-110",
       "pr_number": 210,
@@ -368,7 +368,7 @@
     },
     {
       "run_id": "demo0111",
-      "timestamp": "2026-11-10T16:15:00.108039Z",
+      "timestamp": "2026-11-10T16:15:00.039631Z",
       "git_sha": "ae73acc",
       "branch": "feat/demo-111",
       "pr_number": 211,
@@ -390,7 +390,7 @@
     },
     {
       "run_id": "demo0113",
-      "timestamp": "2026-11-11T14:23:00.108039Z",
+      "timestamp": "2026-11-11T14:23:00.039631Z",
       "git_sha": "28d10e4",
       "branch": "feat/demo-113",
       "pr_number": 213,
@@ -417,7 +417,7 @@
     },
     {
       "run_id": "demo0115",
-      "timestamp": "2026-11-11T17:43:00.108039Z",
+      "timestamp": "2026-11-11T17:43:00.039631Z",
       "git_sha": "65d7bba",
       "branch": "feat/demo-115",
       "pr_number": 215,
@@ -439,7 +439,7 @@
     },
     {
       "run_id": "demo0114",
-      "timestamp": "2026-11-11T18:21:00.108039Z",
+      "timestamp": "2026-11-11T18:21:00.039631Z",
       "git_sha": "7efda37",
       "branch": "feat/demo-114",
       "pr_number": 214,
@@ -461,7 +461,7 @@
     },
     {
       "run_id": "demo0116",
-      "timestamp": "2026-11-12T14:13:00.108039Z",
+      "timestamp": "2026-11-12T14:13:00.039631Z",
       "git_sha": "03bc319",
       "branch": "feat/demo-116",
       "pr_number": 216,
@@ -483,7 +483,7 @@
     },
     {
       "run_id": "demo0119",
-      "timestamp": "2026-11-16T10:32:00.108039Z",
+      "timestamp": "2026-11-16T10:32:00.039631Z",
       "git_sha": "8a051e9",
       "branch": "feat/demo-119",
       "pr_number": 219,
@@ -505,7 +505,7 @@
     },
     {
       "run_id": "demo0117",
-      "timestamp": "2026-11-16T11:31:00.108039Z",
+      "timestamp": "2026-11-16T11:31:00.039631Z",
       "git_sha": "864ab1e",
       "branch": "feat/demo-117",
       "pr_number": 217,
@@ -527,7 +527,7 @@
     },
     {
       "run_id": "demo0118",
-      "timestamp": "2026-11-16T13:31:00.108039Z",
+      "timestamp": "2026-11-16T13:31:00.039631Z",
       "git_sha": "d260e5c",
       "branch": "feat/demo-118",
       "pr_number": 218,
@@ -549,7 +549,7 @@
     },
     {
       "run_id": "demo0122",
-      "timestamp": "2026-11-17T09:39:00.108039Z",
+      "timestamp": "2026-11-17T09:39:00.039631Z",
       "git_sha": "baa0158",
       "branch": "feat/demo-122",
       "pr_number": 222,
@@ -571,7 +571,7 @@
     },
     {
       "run_id": "demo0123",
-      "timestamp": "2026-11-17T12:49:00.108039Z",
+      "timestamp": "2026-11-17T12:49:00.039631Z",
       "git_sha": "d2e9acf",
       "branch": "feat/demo-123",
       "pr_number": 223,
@@ -593,7 +593,7 @@
     },
     {
       "run_id": "demo0120",
-      "timestamp": "2026-11-17T16:54:00.108039Z",
+      "timestamp": "2026-11-17T16:54:00.039631Z",
       "git_sha": "eb9915b",
       "branch": "feat/demo-120",
       "pr_number": 220,
@@ -620,7 +620,7 @@
     },
     {
       "run_id": "demo0121",
-      "timestamp": "2026-11-17T21:36:10.080197Z",
+      "timestamp": "2026-11-17T21:36:10.011789Z",
       "git_sha": "3f8814d",
       "branch": "main",
       "pr_number": null,
@@ -642,7 +642,7 @@
     },
     {
       "run_id": "demo0124",
-      "timestamp": "2026-11-18T09:16:00.108039Z",
+      "timestamp": "2026-11-18T09:16:00.039631Z",
       "git_sha": "9dba339",
       "branch": "feat/demo-124",
       "pr_number": 224,
@@ -664,7 +664,7 @@
     },
     {
       "run_id": "demo0125",
-      "timestamp": "2026-11-18T14:59:00.108039Z",
+      "timestamp": "2026-11-18T14:59:00.039631Z",
       "git_sha": "b9f2fe7",
       "branch": "feat/demo-125",
       "pr_number": 225,
@@ -686,7 +686,7 @@
     },
     {
       "run_id": "demo0126",
-      "timestamp": "2026-11-18T16:22:00.108039Z",
+      "timestamp": "2026-11-18T16:22:00.039631Z",
       "git_sha": "715fac7",
       "branch": "feat/demo-126",
       "pr_number": 226,
@@ -708,7 +708,7 @@
     },
     {
       "run_id": "demo0127",
-      "timestamp": "2026-11-19T10:52:00.108039Z",
+      "timestamp": "2026-11-19T10:52:00.039631Z",
       "git_sha": "6f213e6",
       "branch": "feat/demo-127",
       "pr_number": 227,
@@ -730,7 +730,7 @@
     },
     {
       "run_id": "demo0128",
-      "timestamp": "2026-11-20T15:56:00.108039Z",
+      "timestamp": "2026-11-20T15:56:00.039631Z",
       "git_sha": "2c4578b",
       "branch": "feat/demo-128",
       "pr_number": 228,
@@ -752,7 +752,7 @@
     },
     {
       "run_id": "demo0129",
-      "timestamp": "2026-11-20T16:59:00.108039Z",
+      "timestamp": "2026-11-20T16:59:00.039631Z",
       "git_sha": "09b3718",
       "branch": "feat/demo-129",
       "pr_number": 229,
@@ -774,7 +774,7 @@
     },
     {
       "run_id": "demo0133",
-      "timestamp": "2026-11-23T11:22:00.108039Z",
+      "timestamp": "2026-11-23T11:22:00.039631Z",
       "git_sha": "5649707",
       "branch": "feat/demo-133",
       "pr_number": 233,
@@ -796,7 +796,7 @@
     },
     {
       "run_id": "demo0130",
-      "timestamp": "2026-11-23T13:26:00.108039Z",
+      "timestamp": "2026-11-23T13:26:00.039631Z",
       "git_sha": "44d2abe",
       "branch": "feat/demo-130",
       "pr_number": 230,
@@ -823,7 +823,7 @@
     },
     {
       "run_id": "demo0132",
-      "timestamp": "2026-11-23T14:41:00.108039Z",
+      "timestamp": "2026-11-23T14:41:00.039631Z",
       "git_sha": "43fbe5c",
       "branch": "feat/demo-132",
       "pr_number": 232,
@@ -845,7 +845,7 @@
     },
     {
       "run_id": "demo0131",
-      "timestamp": "2026-11-23T16:25:49.329245Z",
+      "timestamp": "2026-11-23T16:25:49.260837Z",
       "git_sha": "e5c45e2",
       "branch": "main",
       "pr_number": null,
@@ -867,7 +867,7 @@
     },
     {
       "run_id": "demo0135",
-      "timestamp": "2026-11-24T13:11:00.108039Z",
+      "timestamp": "2026-11-24T13:11:00.039631Z",
       "git_sha": "6a03cc9",
       "branch": "feat/demo-135",
       "pr_number": 235,
@@ -889,7 +889,7 @@
     },
     {
       "run_id": "demo0134",
-      "timestamp": "2026-11-24T14:14:00.108039Z",
+      "timestamp": "2026-11-24T14:14:00.039631Z",
       "git_sha": "e4abfa4",
       "branch": "feat/demo-134",
       "pr_number": 234,
@@ -911,7 +911,7 @@
     },
     {
       "run_id": "demo0136",
-      "timestamp": "2026-11-24T14:28:00.108039Z",
+      "timestamp": "2026-11-24T14:28:00.039631Z",
       "git_sha": "1980002",
       "branch": "feat/demo-136",
       "pr_number": 236,
@@ -933,7 +933,7 @@
     },
     {
       "run_id": "demo0141",
-      "timestamp": "2026-11-25T11:23:00.108039Z",
+      "timestamp": "2026-11-25T11:23:00.039631Z",
       "git_sha": "c420cac",
       "branch": "feat/demo-141",
       "pr_number": 241,
@@ -955,7 +955,7 @@
     },
     {
       "run_id": "demo0137",
-      "timestamp": "2026-11-25T14:51:00.108039Z",
+      "timestamp": "2026-11-25T14:51:00.039631Z",
       "git_sha": "7f4d75a",
       "branch": "feat/demo-137",
       "pr_number": 237,
@@ -977,7 +977,7 @@
     },
     {
       "run_id": "demo0140",
-      "timestamp": "2026-11-25T17:36:00.108039Z",
+      "timestamp": "2026-11-25T17:36:00.039631Z",
       "git_sha": "fbf7780",
       "branch": "feat/demo-140",
       "pr_number": 240,
@@ -999,7 +999,7 @@
     },
     {
       "run_id": "demo0138",
-      "timestamp": "2026-11-25T18:03:00.108039Z",
+      "timestamp": "2026-11-25T18:03:00.039631Z",
       "git_sha": "405e2f8",
       "branch": "feat/demo-138",
       "pr_number": 238,
@@ -1026,7 +1026,7 @@
     },
     {
       "run_id": "demo0139",
-      "timestamp": "2026-11-25T21:19:53.277140Z",
+      "timestamp": "2026-11-25T21:19:53.208732Z",
       "git_sha": "8e6f295",
       "branch": "main",
       "pr_number": null,
@@ -1048,7 +1048,7 @@
     },
     {
       "run_id": "demo0144",
-      "timestamp": "2026-11-26T10:16:00.108039Z",
+      "timestamp": "2026-11-26T10:16:00.039631Z",
       "git_sha": "ca56406",
       "branch": "feat/demo-144",
       "pr_number": 244,
@@ -1075,7 +1075,7 @@
     },
     {
       "run_id": "demo0143",
-      "timestamp": "2026-11-26T10:31:00.108039Z",
+      "timestamp": "2026-11-26T10:31:00.039631Z",
       "git_sha": "bab7531",
       "branch": "feat/demo-143",
       "pr_number": 243,
@@ -1097,7 +1097,7 @@
     },
     {
       "run_id": "demo0142",
-      "timestamp": "2026-11-26T14:34:00.108039Z",
+      "timestamp": "2026-11-26T14:34:00.039631Z",
       "git_sha": "b8da54f",
       "branch": "feat/demo-142",
       "pr_number": 242,
@@ -1119,7 +1119,7 @@
     },
     {
       "run_id": "demo0145",
-      "timestamp": "2026-11-27T18:58:00.108039Z",
+      "timestamp": "2026-11-27T18:58:00.039631Z",
       "git_sha": "21b2550",
       "branch": "feat/demo-145",
       "pr_number": 245,
@@ -1141,7 +1141,7 @@
     },
     {
       "run_id": "demo0146",
-      "timestamp": "2026-11-28T15:30:00.108039Z",
+      "timestamp": "2026-11-28T15:30:00.039631Z",
       "git_sha": "2614a25",
       "branch": "feat/demo-146",
       "pr_number": 246,
@@ -1163,7 +1163,7 @@
     },
     {
       "run_id": "demo0147",
-      "timestamp": "2026-11-30T13:32:00.108039Z",
+      "timestamp": "2026-11-30T13:32:00.039631Z",
       "git_sha": "0640dbc",
       "branch": "feat/demo-147",
       "pr_number": 247,
@@ -1185,7 +1185,7 @@
     },
     {
       "run_id": "demo0148",
-      "timestamp": "2026-11-30T14:26:00.108039Z",
+      "timestamp": "2026-11-30T14:26:00.039631Z",
       "git_sha": "a6cc0a9",
       "branch": "feat/demo-148",
       "pr_number": 248,
@@ -1207,7 +1207,7 @@
     },
     {
       "run_id": "demo0151",
-      "timestamp": "2026-12-01T09:29:00.108039Z",
+      "timestamp": "2026-12-01T09:29:00.039631Z",
       "git_sha": "a834c63",
       "branch": "feat/demo-151",
       "pr_number": 251,
@@ -1229,7 +1229,7 @@
     },
     {
       "run_id": "demo0150",
-      "timestamp": "2026-12-01T12:34:00.108039Z",
+      "timestamp": "2026-12-01T12:34:00.039631Z",
       "git_sha": "92255d2",
       "branch": "feat/demo-150",
       "pr_number": 250,
@@ -1251,7 +1251,7 @@
     },
     {
       "run_id": "demo0149",
-      "timestamp": "2026-12-01T16:33:00.108039Z",
+      "timestamp": "2026-12-01T16:33:00.039631Z",
       "git_sha": "25712ad",
       "branch": "feat/demo-149",
       "pr_number": 249,
@@ -1278,7 +1278,7 @@
     },
     {
       "run_id": "demo0152",
-      "timestamp": "2026-12-02T10:51:00.108039Z",
+      "timestamp": "2026-12-02T10:51:00.039631Z",
       "git_sha": "8ef9c98",
       "branch": "feat/demo-152",
       "pr_number": 252,
@@ -1300,7 +1300,7 @@
     },
     {
       "run_id": "demo0154",
-      "timestamp": "2026-12-02T13:09:00.108039Z",
+      "timestamp": "2026-12-02T13:09:00.039631Z",
       "git_sha": "96e3cb2",
       "branch": "feat/demo-154",
       "pr_number": 254,
@@ -1322,7 +1322,7 @@
     },
     {
       "run_id": "demo0155",
-      "timestamp": "2026-12-02T13:39:00.108039Z",
+      "timestamp": "2026-12-02T13:39:00.039631Z",
       "git_sha": "f21db7b",
       "branch": "feat/demo-155",
       "pr_number": 255,
@@ -1344,7 +1344,7 @@
     },
     {
       "run_id": "demo0153",
-      "timestamp": "2026-12-02T15:12:00.108039Z",
+      "timestamp": "2026-12-02T15:12:00.039631Z",
       "git_sha": "fa63bfd",
       "branch": "feat/demo-153",
       "pr_number": 253,
@@ -1366,7 +1366,7 @@
     },
     {
       "run_id": "demo0157",
-      "timestamp": "2026-12-03T11:06:00.108039Z",
+      "timestamp": "2026-12-03T11:06:00.039631Z",
       "git_sha": "31ad6dd",
       "branch": "feat/demo-157",
       "pr_number": 257,
@@ -1388,7 +1388,7 @@
     },
     {
       "run_id": "demo0156",
-      "timestamp": "2026-12-03T17:34:00.108039Z",
+      "timestamp": "2026-12-03T17:34:00.039631Z",
       "git_sha": "b2850fb",
       "branch": "feat/demo-156",
       "pr_number": 256,
@@ -1410,7 +1410,7 @@
     },
     {
       "run_id": "demo0158",
-      "timestamp": "2026-12-04T17:15:00.108039Z",
+      "timestamp": "2026-12-04T17:15:00.039631Z",
       "git_sha": "43adef0",
       "branch": "feat/demo-158",
       "pr_number": 258,
@@ -1432,7 +1432,7 @@
     },
     {
       "run_id": "demo0159",
-      "timestamp": "2026-12-06T09:21:00.108039Z",
+      "timestamp": "2026-12-06T09:21:00.039631Z",
       "git_sha": "ea032f1",
       "branch": "feat/demo-159",
       "pr_number": 259,
@@ -1460,7 +1460,7 @@
     },
     {
       "run_id": "demo0160",
-      "timestamp": "2026-12-06T14:05:47.658073Z",
+      "timestamp": "2026-12-06T14:05:47.589665Z",
       "git_sha": "81be42c",
       "branch": "main",
       "pr_number": null,
@@ -1482,7 +1482,7 @@
     },
     {
       "run_id": "demo0163",
-      "timestamp": "2026-12-07T11:06:00.108039Z",
+      "timestamp": "2026-12-07T11:06:00.039631Z",
       "git_sha": "9d82637",
       "branch": "feat/demo-163",
       "pr_number": 263,
@@ -1504,7 +1504,7 @@
     },
     {
       "run_id": "demo0162",
-      "timestamp": "2026-12-07T12:09:00.108039Z",
+      "timestamp": "2026-12-07T12:09:00.039631Z",
       "git_sha": "9ddfd69",
       "branch": "feat/demo-162",
       "pr_number": 262,
@@ -1526,7 +1526,7 @@
     },
     {
       "run_id": "demo0164",
-      "timestamp": "2026-12-07T12:19:00.108039Z",
+      "timestamp": "2026-12-07T12:19:00.039631Z",
       "git_sha": "43593a4",
       "branch": "feat/demo-164",
       "pr_number": 264,
@@ -1548,7 +1548,7 @@
     },
     {
       "run_id": "demo0161",
-      "timestamp": "2026-12-07T16:21:00.108039Z",
+      "timestamp": "2026-12-07T16:21:00.039631Z",
       "git_sha": "e817273",
       "branch": "feat/demo-161",
       "pr_number": 261,
@@ -1570,7 +1570,7 @@
     },
     {
       "run_id": "demo0166",
-      "timestamp": "2026-12-08T09:09:00.108039Z",
+      "timestamp": "2026-12-08T09:09:00.039631Z",
       "git_sha": "a8c5c59",
       "branch": "feat/demo-166",
       "pr_number": 266,
@@ -1597,7 +1597,7 @@
     },
     {
       "run_id": "demo0165",
-      "timestamp": "2026-12-08T15:42:00.108039Z",
+      "timestamp": "2026-12-08T15:42:00.039631Z",
       "git_sha": "155cb64",
       "branch": "feat/demo-165",
       "pr_number": 265,
@@ -1619,7 +1619,7 @@
     },
     {
       "run_id": "demo0167",
-      "timestamp": "2026-12-09T09:57:00.108039Z",
+      "timestamp": "2026-12-09T09:57:00.039631Z",
       "git_sha": "99bde24",
       "branch": "feat/demo-167",
       "pr_number": 267,
@@ -1647,7 +1647,7 @@
     },
     {
       "run_id": "demo0168",
-      "timestamp": "2026-12-09T18:28:00.108039Z",
+      "timestamp": "2026-12-09T18:28:00.039631Z",
       "git_sha": "d8c1f6d",
       "branch": "feat/demo-168",
       "pr_number": 268,
@@ -1669,7 +1669,7 @@
     },
     {
       "run_id": "demo0171",
-      "timestamp": "2026-12-10T11:22:00.108039Z",
+      "timestamp": "2026-12-10T11:22:00.039631Z",
       "git_sha": "6c051ba",
       "branch": "feat/demo-171",
       "pr_number": 271,
@@ -1691,7 +1691,7 @@
     },
     {
       "run_id": "demo0170",
-      "timestamp": "2026-12-10T12:25:00.108039Z",
+      "timestamp": "2026-12-10T12:25:00.039631Z",
       "git_sha": "625c242",
       "branch": "feat/demo-170",
       "pr_number": 270,
@@ -1713,7 +1713,7 @@
     },
     {
       "run_id": "demo0169",
-      "timestamp": "2026-12-10T15:04:00.108039Z",
+      "timestamp": "2026-12-10T15:04:00.039631Z",
       "git_sha": "029ee80",
       "branch": "feat/demo-169",
       "pr_number": 269,
@@ -1735,7 +1735,7 @@
     },
     {
       "run_id": "demo0174",
-      "timestamp": "2026-12-14T12:03:00.108039Z",
+      "timestamp": "2026-12-14T12:03:00.039631Z",
       "git_sha": "d2b27f7",
       "branch": "feat/demo-174",
       "pr_number": 274,
@@ -1757,7 +1757,7 @@
     },
     {
       "run_id": "demo0172",
-      "timestamp": "2026-12-14T18:34:00.108039Z",
+      "timestamp": "2026-12-14T18:34:00.039631Z",
       "git_sha": "4e6f2eb",
       "branch": "feat/demo-172",
       "pr_number": 272,
@@ -1785,7 +1785,7 @@
     },
     {
       "run_id": "demo0173",
-      "timestamp": "2026-12-14T22:21:17.827533Z",
+      "timestamp": "2026-12-14T22:21:17.759125Z",
       "git_sha": "98fc287",
       "branch": "main",
       "pr_number": null,
@@ -1807,7 +1807,7 @@
     },
     {
       "run_id": "demo0178",
-      "timestamp": "2026-12-15T11:00:00.108039Z",
+      "timestamp": "2026-12-15T11:00:00.039631Z",
       "git_sha": "1107cf7",
       "branch": "feat/demo-178",
       "pr_number": 278,
@@ -1834,7 +1834,7 @@
     },
     {
       "run_id": "demo0179",
-      "timestamp": "2026-12-15T15:24:54.969248Z",
+      "timestamp": "2026-12-15T15:24:54.900840Z",
       "git_sha": "4c90e2d",
       "branch": "main",
       "pr_number": null,
@@ -1856,7 +1856,7 @@
     },
     {
       "run_id": "demo0177",
-      "timestamp": "2026-12-15T15:42:00.108039Z",
+      "timestamp": "2026-12-15T15:42:00.039631Z",
       "git_sha": "248726b",
       "branch": "feat/demo-177",
       "pr_number": 277,
@@ -1878,7 +1878,7 @@
     },
     {
       "run_id": "demo0175",
-      "timestamp": "2026-12-15T16:59:00.108039Z",
+      "timestamp": "2026-12-15T16:59:00.039631Z",
       "git_sha": "1fdbc46",
       "branch": "feat/demo-175",
       "pr_number": 275,
@@ -1905,7 +1905,7 @@
     },
     {
       "run_id": "demo0176",
-      "timestamp": "2026-12-15T22:38:59.505327Z",
+      "timestamp": "2026-12-15T22:38:59.436919Z",
       "git_sha": "f6be4e4",
       "branch": "main",
       "pr_number": null,
@@ -1926,30 +1926,8 @@
       "duration_seconds": 70.1
     },
     {
-      "run_id": "demo0185",
-      "timestamp": "2026-12-16T01:59:48.108039Z",
-      "git_sha": "74d6842",
-      "branch": "main",
-      "pr_number": null,
-      "event_type": "merge",
-      "posture_score_before": 68.9,
-      "posture_score_after": 88.0,
-      "score_delta": 19.1,
-      "regressions_introduced": 0,
-      "regressions_by_severity": {},
-      "benchmarks_violated": [],
-      "auto_fix_pr_opened": false,
-      "auto_fix_pr_url": null,
-      "scanner_findings": {
-        "checkov": 2,
-        "tfsec": 1,
-        "trivy": 3
-      },
-      "duration_seconds": 44.1
-    },
-    {
       "run_id": "demo0180",
-      "timestamp": "2026-12-16T10:47:00.108039Z",
+      "timestamp": "2026-12-16T10:47:00.039631Z",
       "git_sha": "f64bf64",
       "branch": "feat/demo-180",
       "pr_number": 280,
@@ -1971,7 +1949,7 @@
     },
     {
       "run_id": "demo0183",
-      "timestamp": "2026-12-16T11:47:00.108039Z",
+      "timestamp": "2026-12-16T11:47:00.039631Z",
       "git_sha": "1f59df3",
       "branch": "feat/demo-183",
       "pr_number": 283,
@@ -1993,7 +1971,7 @@
     },
     {
       "run_id": "demo0181",
-      "timestamp": "2026-12-16T13:52:00.108039Z",
+      "timestamp": "2026-12-16T13:52:00.039631Z",
       "git_sha": "e79f05b",
       "branch": "feat/demo-181",
       "pr_number": 281,
@@ -2020,7 +1998,7 @@
     },
     {
       "run_id": "demo0184",
-      "timestamp": "2026-12-16T15:20:00.108039Z",
+      "timestamp": "2026-12-16T15:20:00.039631Z",
       "git_sha": "57b1fc0",
       "branch": "feat/demo-184",
       "pr_number": 284,
@@ -2047,8 +2025,30 @@
       "duration_seconds": 93.3
     },
     {
+      "run_id": "demo0185",
+      "timestamp": "2026-12-16T16:49:26.039631Z",
+      "git_sha": "74d6842",
+      "branch": "main",
+      "pr_number": null,
+      "event_type": "merge",
+      "posture_score_before": 68.9,
+      "posture_score_after": 88.0,
+      "score_delta": 19.1,
+      "regressions_introduced": 0,
+      "regressions_by_severity": {},
+      "benchmarks_violated": [],
+      "auto_fix_pr_opened": false,
+      "auto_fix_pr_url": null,
+      "scanner_findings": {
+        "checkov": 2,
+        "tfsec": 1,
+        "trivy": 3
+      },
+      "duration_seconds": 44.1
+    },
+    {
       "run_id": "demo0182",
-      "timestamp": "2026-12-16T16:57:54.787111Z",
+      "timestamp": "2026-12-16T16:57:54.718703Z",
       "git_sha": "d96924b",
       "branch": "main",
       "pr_number": null,
@@ -2451,13 +2451,6 @@
     },
     {
       "date": "2026-12-16",
-      "score": 88.0,
-      "pr_number": null,
-      "delta": 19.1,
-      "is_regression": false
-    },
-    {
-      "date": "2026-12-16",
       "score": 78.2,
       "pr_number": 280,
       "delta": 0.2,
@@ -2483,6 +2476,13 @@
       "pr_number": 284,
       "delta": -10.0,
       "is_regression": true
+    },
+    {
+      "date": "2026-12-16",
+      "score": 88.0,
+      "pr_number": null,
+      "delta": 19.1,
+      "is_regression": false
     },
     {
       "date": "2026-12-16",
